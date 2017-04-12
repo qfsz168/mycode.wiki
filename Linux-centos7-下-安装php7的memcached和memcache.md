@@ -1,5 +1,3 @@
-# Linux centos7 下 安装php7的memcached和memcache
-
 I、memcached
 
 （1）安装 libmemcached 
